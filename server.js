@@ -11,14 +11,14 @@ app.use(cors())
 // Enable JSON parsing
 app.use(express.json())
 
-// MongoDB connection
-//mongoose.connect(process.env.MONGO_URI)
-//.then(()=>{
-//console.log("MongoDB Connected")
-//})
-//.catch((error)=>{
-//console.log(error)
-//})
+//MongoDB connection
+mongoose.connect(process.env.MONGO_URI)
+.then(()=>{
+console.log("MongoDB Connected")
+})
+.catch((error)=>{
+console.log(error)
+})
 
 // Test API
 app.get("/api/test",(req,res)=>{
